@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hello there 👋
 
-<!--
-**Ajmalm123/Ajmalm123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Backend Developer by day ☼ and Open Source Contributor by night ☾
 
-Here are some ideas to get you started:
+Backend Developer at [Aufait Technologies]();<br>
+Based in Malappuram, India;<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚙️ I use daily: `.nodejs(javascript), .php, .expressjs, .laravel, .yii, .restfulapis, .microservicesarchitecture`
+- 🌍 I'm mostly active within the **Node.js (JavaScript) Community**
+- 💬 `ping` me about **Microservices architecture, AWS deployment strategies, and Backend development with Node.js and PHP.**
+- 📫 How to reach me: [ajmalm43210@gmail.com](mailto:ajmalm43210@gmail.com)
+- ⚡ Fun fact: I'm an avid tech explorer and once took on a weekend challenge to build a fully functional weather app—just for fun!
+
+---
+
+### ✍️ Blog & Content
+
+### 💖 Support
